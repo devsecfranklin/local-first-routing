@@ -5,7 +5,7 @@ Empirical whitepaper and reference implementations for edge-accelerated heuristi
 ## Where things live
 
 | Folder | What it holds |
-|---|---|
+| --- | --- |
 | `stages/` | 5-stage research pipeline (`01_collect` through `05_publish`) |
 | `_shared/` | factory rules that never change per run ([paper-standards.md](_shared/paper-standards.md)) |
 | `_tools/` | validation scripts (`links.py`, `index.py`) |
@@ -16,7 +16,7 @@ Empirical whitepaper and reference implementations for edge-accelerated heuristi
 ## Route by what just happened
 
 | If | Go to | Then stop at |
-|---|---|---|
+| --- | --- | --- |
 | orienting on the pipeline | [CONTEXT.md](CONTEXT.md) | stage list |
 | starting a new run | [01_collect](stages/01_collect/CONTEXT.md) | stage 01 check |
 | previous stage passed its check | next numbered stage in `stages/` | that stage's check |

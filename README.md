@@ -25,7 +25,7 @@ local-first-routing/
 ## ICM Pipeline Overview
 
 | Stage | Contract | Purpose |
-|---|---|---|
+| --- | --- | --- |
 | 01 Collect | [stages/01_collect/CONTEXT.md](stages/01_collect/CONTEXT.md) | Inventory repository files, metadata, and build config |
 | 02 Analyze | [stages/02_analyze/CONTEXT.md](stages/02_analyze/CONTEXT.md) | Statistical analysis of `results/*.csv` and `evals/` |
 | 03 Synthesize | [stages/03_synthesize/CONTEXT.md](stages/03_synthesize/CONTEXT.md) | Integrate results into `paper/` and `slides/` |
@@ -41,4 +41,4 @@ University of Colorado Denver (Business School — Information Systems) / Bitsma
 
 See [CITATION.cff](CITATION.cff) for citation metadata.  
 [![DOI](https://zenodo.org/badge/721994475.svg)](https://doi.org/10.5281/zenodo.1613936)  
-Distributed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+Distributed under CC BY 4.0: <https://creativecommons.org/licenses/by/4.0/>
