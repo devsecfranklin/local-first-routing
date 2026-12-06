@@ -27,6 +27,11 @@ build/
 # Autotools generated artifacts
 Makefile
 Makefile.in
+paper/Makefile
+paper/Makefile.in
+slides/Makefile
+slides/Makefile.in
+slides/compile.log
 aclocal.m4
 autom4te.cache/
 config/

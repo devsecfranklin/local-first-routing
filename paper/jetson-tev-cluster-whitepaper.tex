@@ -140,7 +140,7 @@
 \fancyhf{}
 \lhead{\footnotesize\color{medgray}Edge-Accelerated Heuristic Triage: Tev on NVIDIA Jetson}
 \rhead{\footnotesize\color{medgray}CU Denver \& Bitsmasher Lab Technical White Paper}
-\lfoot{\footnotesize\color{medgray}December 2, 2026}
+\lfoot{\footnotesize\color{medgray}December 4, 2026}
 \cfoot{\footnotesize\color{medgray}\thepage}
 \rfoot{\footnotesize\color{medgray}Working Draft (v1.3-empirical)}
 \renewcommand{\headrulewidth}{0.4pt}
@@ -150,7 +150,7 @@
 
 \fancypagestyle{firstpage}{
     \fancyhf{}
-    \lfoot{\footnotesize\color{medgray}December 2, 2026}
+    \lfoot{\footnotesize\color{medgray}December 4, 2026}
     \cfoot{\footnotesize\color{medgray}\thepage}
     \rfoot{\footnotesize\color{medgray}Working Draft (v1.3-empirical)}
     \renewcommand{\headrulewidth}{0pt}
@@ -192,7 +192,7 @@
         {\normalsize\bfseries Franklin E. Diaz\textsuperscript{1,2} \,and\, Bitsmasher Lab Research Engineering\textsuperscript{2}}\\[4pt]
         {\small \textsuperscript{1}Business School, Information Systems, University of Colorado Denver (Office: BUS 6204) \quad $\cdot$ \quad \textsuperscript{2}Bitsmasher Lab}\\[2pt]
         {\footnotesize\color{medgray} Principal Investigator: \href{mailto:franklin.diaz@ucdenver.edu}{franklin.diaz@ucdenver.edu} \,|\, \href{mailto:franklin@bitsmasher.net}{franklin@bitsmasher.net} \quad $\cdot$ \quad ORCID: \href{https://orcid.org/0000-0003-4586-8500}{0000-0003-4586-8500}}\\[2pt]
-        {\footnotesize\color{medgray} Date: December 2, 2026 \quad $\cdot$ \quad Status: Working Draft (v1.3-empirical) \quad $\cdot$ \quad \href{https://github.com/devsecfranklin/jetson-tev-cluster-whitepaper}{github.com/devsecfranklin/jetson-tev-cluster-whitepaper}}
+        {\footnotesize\color{medgray} Date: December 4, 2026 \quad $\cdot$ \quad Status: Working Draft (v1.3-empirical) \quad $\cdot$ \quad \href{https://github.com/devsecfranklin/local-first-routing}{github.com/devsecfranklin/local-first-routing}}
     \end{center}
     \vspace{4pt}
     \noindent\color{darkblue}\rule{\linewidth}{0.8pt}\color{black}
@@ -574,9 +574,9 @@ Figure~\ref{fig:task-completion} pairs the empirical $N=60$ pilot task-completio
     title={(a) Empirical $p_{50}$ Latency: Step~2 vs.\ Nano~2GB}
 ]
 \addplot[fill=medgray!75, draw=black!70]
-    table [x=label, y=without_tev_p50_ms, col sep=comma] {results/task_completion_times.csv};
+    table [x=label, y=without_tev_p50_ms, col sep=comma] {../results/task_completion_times.csv};
 \addplot[fill=myblue!85, draw=darkblue]
-    table [x=label, y=with_tev_p50_ms, col sep=comma] {results/task_completion_times.csv};
+    table [x=label, y=with_tev_p50_ms, col sep=comma] {../results/task_completion_times.csv};
 \legend{Without \texttt{tev1} (\texttt{qwen3.5:9b}), With \texttt{tev1} (Nano CPU)}
 \end{axis}
 \end{tikzpicture}
