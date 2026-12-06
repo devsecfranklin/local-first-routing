@@ -6,8 +6,8 @@ affiliation: "University of Colorado Denver (Business School, Information System
 email:
   - "franklin.diaz@ucdenver.edu"
   - "franklin@bitsmasher.net"
-date: "2026-12-02"
-version: "1.3-empirical"
+date: "2026-12-05"
+version: "1.3.1"
 status: "Working Draft"
 keywords:
   - "Edge AI"
@@ -34,8 +34,8 @@ repository: "https://github.com/devsecfranklin/local-first-routing"
 **Principal Investigator / Author:** Franklin E. Diaz (Adjunct Faculty, Information Systems, Business School, University of Colorado Denver; Bitsmasher Lab) — ORCID: `0000-0003-4586-8500`  
 **Contact:** `franklin.diaz@ucdenver.edu` / `franklin@bitsmasher.net`  
 **Engineering Contributors:** Bitsmasher Lab Research Engineering  
-**Date:** December 4, 2026  
-**Status:** Working Draft (v1.3-empirical)  
+**Date:** December 5, 2026  
+**Status:** Working Draft (v1.3.1)  
 **Repository:** `https://github.com/devsecfranklin/local-first-routing`  
 
 ---

@@ -1,18 +1,19 @@
 {
-  "git_branch": "20261205-01",
-  "git_head": "03f29cb",
+  "version": "1.3.1",
+  "git_branch": "main",
+  "git_head": "9e695ba",
   "artifacts": {
     "paper/jetson-tev-cluster-whitepaper.pdf": {
-      "sha256": "b17662650e534b7f98c846447aea2fce7a62d2f87794fc682b675fcc1dff19ac",
-      "bytes": 708449
+      "sha256": "45122e595dcde154d0545c42b08ec2c9c726f7feddb5a02bd9da3041883eabef",
+      "bytes": 708432
     },
     "paper/jetson-tev-cluster-whitepaper.md": {
-      "sha256": "864b911756d79f57b0875ebc54999e7397469965fbd9a86c7638d2b67669f54e",
-      "bytes": 39820
+      "sha256": "a5360cd7655caae019abc1d4be67329dea788e6fdcbb379d01f4ee626c3b2a6c",
+      "bytes": 39804
     },
     "slides/slides.pdf": {
-      "sha256": "55b35aae66b89f97b846936061a1f99a8a19e71ebcbf9c187f1a6ead1b62c578",
-      "bytes": 295650
+      "sha256": "d3505f34cc11d89bb53429b386d1465f6ffcd6b967ed212f3547f7adc5e5b8f9",
+      "bytes": 295869
     },
     "results/task_completion_times.csv": {
       "sha256": "13700c1183433be69c1da57d9fefd96c8452a26e18f7c6e4a1cf5a172a9c04e5",
@@ -23,8 +24,8 @@
       "bytes": 542
     },
     "CITATION.cff": {
-      "sha256": "d3a62d9f36209fc2c2fcc0cb4fe8644a2cf617b61b51bc20c1e9a81a24318fde",
-      "bytes": 1309
+      "sha256": "d1d60ff853eebe0ac6084e2c1711192886d63af825f69fd485e2395859eb9457",
+      "bytes": 1301
     },
     ".zenodo.json": {
       "sha256": "a39dc5ca2aa38c5f441e5314e4773cb662cd592355d8c333eb4b817a581ebb76",
