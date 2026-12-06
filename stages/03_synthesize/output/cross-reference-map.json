@@ -1,0 +1,47 @@
+{
+  "paper_tex": "paper/jetson-tev-cluster-whitepaper.tex",
+  "paper_md": "paper/jetson-tev-cluster-whitepaper.md",
+  "slides_tex": "slides/slides.tex",
+  "labels": [
+    "fig:topology",
+    "tab:hardware",
+    "sec:opp-triage",
+    "eq:ev-score",
+    "sec:results",
+    "eq:breakeven",
+    "fig:task-completion",
+    "tab:results-latency",
+    "tab:results-economics"
+  ],
+  "missing_refs": [],
+  "citations_used": [
+    "atnagulov2026openclaw",
+    "delaunay2026systemone",
+    "elmghari2026jev",
+    "geminiteam2023gemini",
+    "together2026tev1",
+    "wang2026temporal"
+  ],
+  "csv_bindings": {
+    "paper_tex": [
+      "results/task_completion_times.csv",
+      "results/task_completion_times.csv"
+    ],
+    "slides_tex": [
+      "results/task_completion_times.csv",
+      "results/task_completion_times.csv"
+    ]
+  },
+  "parity_checks": {
+    "mean_deflection_45_0_pct": {
+      "paper_tex": true,
+      "paper_md": true,
+      "slides_tex": true
+    },
+    "cloud_cost_delta_46_1_pct": {
+      "paper_tex": true,
+      "paper_md": true,
+      "slides_tex": true
+    }
+  }
+}
