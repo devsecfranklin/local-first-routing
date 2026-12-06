@@ -1,58 +1,44 @@
-# Jetson TEV Cluster Whitepaper - Research Project
+# Local-First Routing: Edge-Accelerated Heuristic Triage (Project Tev)
 
-A comprehensive analysis of Tesla V100 GPU cluster optimization for edge AI workloads in high-density computing environments.
+Paired A/B evaluation comparing **WITH `tev1:0.8b`** (System 1 edge gating on 4× NVIDIA Jetson Nano 2GB nodes `node900`–`node903`) vs. **WITHOUT `tev1`** (System 2 workstation or cloud models alone). See [llms.txt](llms.txt) for the full machine-readable artifact index and [AGENTS.md](AGENTS.md) for the ICM pipeline entry point.
 
 ## Project Structure
 
-```
-jetson-tev-cluster-whitepaper/
-├── paper/                 # Source LaTeX and Markdown documents
-├── evals/                 # Evaluation results and benchmarks
-├── docs/                  # Technical documentation
-├── results/               # Raw results and datasets
-├── examples/              # Example configurations
-├── images/                # Generated figures and screenshots
-├── stages/                # ICM pipeline stages
-│   ├── 01_collect/       # Data collection phase
-│   │   └── output/      # Collected artifacts
-│   ├── 02_analyze/       # Analysis phase
-│   │   └── output/      # Analysis results
-│   ├── 03_synthesize/    # Synthesis phase
-│   │   └── output/      # Synthesized content
-│   ├── 04_review/        # Review phase
-│   │   └── output/      # Review findings
-│   └── 05_publish/       # Publication phase
-│       └── output/      # Final publications
-├── output/               # Aggregated outputs from all stages
-├── _index.md             # Project landing page
-├── CITATION.cff          # Citation metadata
-├── .zenodo.json          # Zenodo DOI registration config
-├── AGENTS.md             # Agent roles and capabilities
+```text
+local-first-routing/
+├── AGENTS.md              # ICM L0 entry & routing table
+├── CONTEXT.md             # ICM L1 pipeline overview
+├── _shared/               # Stable research & LaTeX standards (factory)
+├── _tools/                # ICM link & index validators (links.py, index.py)
+├── stages/                # 5-stage ICM pipeline (01_collect .. 05_publish)
+├── paper/                 # LaTeX whitepaper & BibTeX (Autotools)
+├── slides/                # Beamer presentation deck (Autotools)
+├── results/               # Empirical CSV datasets (N=60, 4-backend comparison)
+├── evals/                 # Evaluation datasets & scripts
+├── docs/                  # Experimental roadmap & technical guides
+├── examples/              # Sanitized runnable reference implementations
+├── images/                # Figures and media
+├── CITATION.cff           # Citation metadata
+└── .zenodo.json           # Zenodo DOI archival config
 ```
 
 ## ICM Pipeline Overview
 
-The ICM (Incremental Content Management) pipeline enables iterative research workflow with five stages:
-
-| Stage | Directory | Purpose |
-|-------|-----------|---------|
-| 01 Collect | `stages/01_collect/output/` | Aggregate source data, literature, and benchmarks |
-| 02 Analyze | `stages/02_analyze/output/` | Statistical analysis, performance modeling, benchmarking |
-| 03 Synthesize | `stages/03_synthesize/output/` | Cross-stage synthesis, narrative construction, figure generation |
-| 04 Review | `stages/04_review/output/` | QA validation, peer review simulation, formatting compliance |
-| 05 Publish | `stages/05_publish/output/` | Final publication preparation and distribution |
+| Stage | Contract | Purpose |
+|---|---|---|
+| 01 Collect | [stages/01_collect/CONTEXT.md](stages/01_collect/CONTEXT.md) | Inventory repository files, metadata, and build config |
+| 02 Analyze | [stages/02_analyze/CONTEXT.md](stages/02_analyze/CONTEXT.md) | Statistical analysis of `results/*.csv` and `evals/` |
+| 03 Synthesize | [stages/03_synthesize/CONTEXT.md](stages/03_synthesize/CONTEXT.md) | Integrate results into `paper/` and `slides/` |
+| 04 Review | [stages/04_review/CONTEXT.md](stages/04_review/CONTEXT.md) | Validate LaTeX build, citations, and AI disclosures |
+| 05 Publish | [stages/05_publish/CONTEXT.md](stages/05_publish/CONTEXT.md) | Tag release, checksums, and Zenodo/DOI deposit |
 
 ## Lead Researcher
 
-**Franklin Diaz**  
-ORCID: [0000-0003-4586-8500](https://orcid.org/0000-0003-4586-8500)  
-CU Denver / Bitsmasher Labs
+**Franklin E. Diaz** — ORCID: [0000-0003-4586-8500](https://orcid.org/0000-0003-4586-8500)  
+University of Colorado Denver (Business School — Information Systems) / Bitsmasher Lab
 
-## Citations
+## Citations & License
 
-See [CITATION.cff](CITATION.cff) for proper citation format.
-[![DOI](https://zenodo.org/badge/721994475.svg)](https://doi.org/10.5281/zenodo.1613936)
-
-## License
-
-This work is distributed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+See [CITATION.cff](CITATION.cff) for citation metadata.  
+[![DOI](https://zenodo.org/badge/721994475.svg)](https://doi.org/10.5281/zenodo.1613936)  
+Distributed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
