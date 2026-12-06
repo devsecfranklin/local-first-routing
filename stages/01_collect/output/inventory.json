@@ -1,0 +1,296 @@
+{
+  "root": "/home/franklin/Documents/research/projects/local-first-routing",
+  "categories": {
+    "paper": [
+      {
+        "path": "paper/Makefile",
+        "bytes": 15019
+      },
+      {
+        "path": "paper/Makefile.am",
+        "bytes": 2047
+      },
+      {
+        "path": "paper/Makefile.in",
+        "bytes": 14002
+      },
+      {
+        "path": "paper/jetson-tev-cluster-whitepaper.aux",
+        "bytes": 9444
+      },
+      {
+        "path": "paper/jetson-tev-cluster-whitepaper.bbl",
+        "bytes": 1889
+      },
+      {
+        "path": "paper/jetson-tev-cluster-whitepaper.blg",
+        "bytes": 910
+      },
+      {
+        "path": "paper/jetson-tev-cluster-whitepaper.fdb_latexmk",
+        "bytes": 38062
+      },
+      {
+        "path": "paper/jetson-tev-cluster-whitepaper.fls",
+        "bytes": 35402
+      },
+      {
+        "path": "paper/jetson-tev-cluster-whitepaper.log",
+        "bytes": 51908
+      },
+      {
+        "path": "paper/jetson-tev-cluster-whitepaper.md",
+        "bytes": 39820
+      },
+      {
+        "path": "paper/jetson-tev-cluster-whitepaper.out",
+        "bytes": 6124
+      },
+      {
+        "path": "paper/jetson-tev-cluster-whitepaper.pdf",
+        "bytes": 708449
+      },
+      {
+        "path": "paper/jetson-tev-cluster-whitepaper.synctex.gz",
+        "bytes": 145869
+      },
+      {
+        "path": "paper/jetson-tev-cluster-whitepaper.tex",
+        "bytes": 55395
+      },
+      {
+        "path": "paper/mybib.bib",
+        "bytes": 3004
+      }
+    ],
+    "slides": [
+      {
+        "path": "slides/Makefile",
+        "bytes": 15093
+      },
+      {
+        "path": "slides/Makefile.am",
+        "bytes": 2116
+      },
+      {
+        "path": "slides/Makefile.in",
+        "bytes": 14073
+      },
+      {
+        "path": "slides/compile.sh",
+        "bytes": 872
+      },
+      {
+        "path": "slides/preamble.tex",
+        "bytes": 2480
+      },
+      {
+        "path": "slides/slides.pdf",
+        "bytes": 295650
+      },
+      {
+        "path": "slides/slides.tex",
+        "bytes": 21832
+      }
+    ],
+    "results": [
+      {
+        "path": "results/README.md",
+        "bytes": 2526
+      },
+      {
+        "path": "results/backend_comparison.csv",
+        "bytes": 542
+      },
+      {
+        "path": "results/task_completion_times.csv",
+        "bytes": 487
+      }
+    ],
+    "evals": [
+      {
+        "path": "evals/datasets/pilot_corpus.jsonl",
+        "bytes": 29669
+      },
+      {
+        "path": "evals/results/decision_audit.jsonl",
+        "bytes": 150033
+      },
+      {
+        "path": "evals/results/pilot_summary.json",
+        "bytes": 13374
+      },
+      {
+        "path": "evals/results/systems_metrics.json",
+        "bytes": 1818
+      },
+      {
+        "path": "evals/scripts/__pycache__/bench_callout_deflection.cpython-313.pyc",
+        "bytes": 31517
+      },
+      {
+        "path": "evals/scripts/__pycache__/bench_systems_metrics.cpython-313.pyc",
+        "bytes": 11801
+      },
+      {
+        "path": "evals/scripts/__pycache__/build_pilot_dataset.cpython-313.pyc",
+        "bytes": 13264
+      },
+      {
+        "path": "evals/scripts/bench_callout_deflection.py",
+        "bytes": 25017
+      },
+      {
+        "path": "evals/scripts/bench_systems_metrics.py",
+        "bytes": 9032
+      },
+      {
+        "path": "evals/scripts/build_pilot_dataset.py",
+        "bytes": 25027
+      }
+    ],
+    "docs": [
+      {
+        "path": "docs/2026-12-02-edge-computing-heuristic-job-discovery-banner.jpg",
+        "bytes": 645280
+      },
+      {
+        "path": "docs/2026-12-02-edge-computing-heuristic-job-discovery-banner.png",
+        "bytes": 1284539
+      },
+      {
+        "path": "docs/2026-12-02-edge-computing-heuristic-job-discovery-feed-hook.md",
+        "bytes": 1568
+      },
+      {
+        "path": "docs/2026-12-02-edge-computing-heuristic-job-discovery-pulse.docx",
+        "bytes": 40313
+      },
+      {
+        "path": "docs/2026-12-02-edge-computing-heuristic-job-discovery-pulse.html",
+        "bytes": 7456
+      },
+      {
+        "path": "docs/2026-12-02-edge-computing-heuristic-job-discovery-pulse.md",
+        "bytes": 6515
+      },
+      {
+        "path": "docs/2026-12-02-edge-computing-heuristic-job-discovery-pulse.pdf",
+        "bytes": 86607
+      },
+      {
+        "path": "docs/EXPERIMENTS-AND-USE-CASES.md",
+        "bytes": 36585
+      },
+      {
+        "path": "docs/job-search-pipeline.md",
+        "bytes": 12757
+      },
+      {
+        "path": "docs/publishing-guide.md",
+        "bytes": 4988
+      },
+      {
+        "path": "docs/tev-ai-edge-computing-and-personalized-job-discovery.md",
+        "bytes": 13574
+      },
+      {
+        "path": "docs/tev-linkedin-article.html",
+        "bytes": 17128
+      }
+    ],
+    "examples": [
+      {
+        "path": "examples/README.md",
+        "bytes": 2235
+      },
+      {
+        "path": "examples/bills_triage/README.md",
+        "bytes": 1180
+      },
+      {
+        "path": "examples/bills_triage/__pycache__/find_bills_tev.cpython-313.pyc",
+        "bytes": 12329
+      },
+      {
+        "path": "examples/bills_triage/find_bills_tev.py",
+        "bytes": 9277
+      },
+      {
+        "path": "examples/opportunity_triage/README.md",
+        "bytes": 4995
+      },
+      {
+        "path": "examples/opportunity_triage/__pycache__/build_verified_pdf.cpython-313.pyc",
+        "bytes": 3982
+      },
+      {
+        "path": "examples/opportunity_triage/__pycache__/evaluator.cpython-313.pyc",
+        "bytes": 15590
+      },
+      {
+        "path": "examples/opportunity_triage/__pycache__/jetson_scorer.cpython-313.pyc",
+        "bytes": 11431
+      },
+      {
+        "path": "examples/opportunity_triage/__pycache__/job_scout.cpython-313.pyc",
+        "bytes": 49495
+      },
+      {
+        "path": "examples/opportunity_triage/__pycache__/sync_tracker.cpython-313.pyc",
+        "bytes": 27363
+      },
+      {
+        "path": "examples/opportunity_triage/build_verified_pdf.py",
+        "bytes": 2662
+      },
+      {
+        "path": "examples/opportunity_triage/candidate_profile.example.txt",
+        "bytes": 563
+      },
+      {
+        "path": "examples/opportunity_triage/evaluator.py",
+        "bytes": 11250
+      },
+      {
+        "path": "examples/opportunity_triage/jetson_scorer.py",
+        "bytes": 8942
+      },
+      {
+        "path": "examples/opportunity_triage/job_scout.py",
+        "bytes": 33761
+      },
+      {
+        "path": "examples/opportunity_triage/scout_config.example.yaml",
+        "bytes": 3050
+      },
+      {
+        "path": "examples/opportunity_triage/sync_tracker.py",
+        "bytes": 22874
+      },
+      {
+        "path": "examples/requirements.txt",
+        "bytes": 133
+      }
+    ],
+    "images": [
+      {
+        "path": "images/ucd-wide.jpg",
+        "bytes": 7389
+      }
+    ]
+  },
+  "metadata": {
+    "citation_cff_version": "\"1.3-empirical\"",
+    "zenodo_title": "Edge-Accelerated Heuristic Triage: Operating Tev Decision Models on an NVIDIA Jetson Cluster",
+    "zenodo_license": "MIT",
+    "bibtex_keys": [
+      "atnagulov2026openclaw",
+      "delaunay2026systemone",
+      "elmghari2026jev",
+      "together2026tev1",
+      "wang2026temporal",
+      "geminiteam2023gemini"
+    ]
+  }
+}

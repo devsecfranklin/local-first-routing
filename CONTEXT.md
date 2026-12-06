@@ -3,7 +3,7 @@
 The flow in one line: collect repository artifacts, analyze benchmarks, synthesize paper updates, review build & citations, publish release.
 
 | Stage | Job |
-|---|---|
+| --- | --- |
 | [01_collect](stages/01_collect/CONTEXT.md) | Inventory repo, metadata, and sources |
 | [02_analyze](stages/02_analyze/CONTEXT.md) | Compute benchmark stats and check scripts |
 | [03_synthesize](stages/03_synthesize/CONTEXT.md) | Integrate results into paper and slides |

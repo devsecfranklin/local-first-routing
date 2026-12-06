@@ -368,4 +368,4 @@ The combination of the 4-node NVIDIA Jetson Nano 2GB edge cluster (`node900`–`
 5. Haoxuan Wang, Wayne Wu, Yan Yan, and Bolei Zhou. *Looking Back to Move Forward: Temporal Verification for Generative Robot Policies*. arXiv preprint `arXiv:2609.39038v1` [cs.RO], September 30, 2026. Available at: <https://arxiv.org/html/2609.39038v1> (accessed November 30, 2026).
 6. Gemini Team, Google. *Gemini: A Family of Highly Capable Multimodal Models*. arXiv preprint `arXiv:2312.11805` [cs.CL], December 2023. Available at: <https://arxiv.org/abs/2312.11805>.
 
-Full BibTeX database: [`paper/mybib.bib`](paper/mybib.bib).
+Full BibTeX database: [`mybib.bib`](mybib.bib).

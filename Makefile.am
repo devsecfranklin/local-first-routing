@@ -6,7 +6,7 @@ ACLOCAL_AMFLAGS = -I aclocal/latex-m4
 
 SUBDIRS = paper slides
 
-PAPER_MD = jetson-tev-cluster-whitepaper.md
+PAPER_MD = paper/jetson-tev-cluster-whitepaper.md
 BIB_SRC  = paper/mybib.bib
 
 EXTRA_DIST = \

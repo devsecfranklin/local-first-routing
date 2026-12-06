@@ -1,0 +1,144 @@
+{
+  "task_completion_times": {
+    "n_workflows": 6,
+    "deflection_pct": {
+      "mean": 45.0,
+      "min": 0.0,
+      "max": 80.0
+    },
+    "without_tev_p50_ms": {
+      "mean": 134.03,
+      "min": 123.7,
+      "max": 152.5
+    },
+    "with_tev_p50_ms": {
+      "mean": 11204.58,
+      "min": 9020.1,
+      "max": 14174.2
+    },
+    "workflows": [
+      {
+        "workflow": "inbox_triage",
+        "mode": "async",
+        "deflection_pct": 70.0,
+        "without_tev_p50_ms": 152.5,
+        "with_tev_p50_ms": 14174.2,
+        "p50_ratio_with_over_without": 92.9
+      },
+      {
+        "workflow": "tool_safety_gate",
+        "mode": "sync",
+        "deflection_pct": 10.0,
+        "without_tev_p50_ms": 123.7,
+        "with_tev_p50_ms": 12303.6,
+        "p50_ratio_with_over_without": 99.5
+      },
+      {
+        "workflow": "memory_compaction",
+        "mode": "async",
+        "deflection_pct": 0.0,
+        "without_tev_p50_ms": 128.2,
+        "with_tev_p50_ms": 9821.0,
+        "p50_ratio_with_over_without": 76.6
+      },
+      {
+        "workflow": "syslog_filtering",
+        "mode": "async",
+        "deflection_pct": 60.0,
+        "without_tev_p50_ms": 137.8,
+        "with_tev_p50_ms": 11305.3,
+        "p50_ratio_with_over_without": 82.0
+      },
+      {
+        "workflow": "complexity_routing",
+        "mode": "sync",
+        "deflection_pct": 50.0,
+        "without_tev_p50_ms": 127.4,
+        "with_tev_p50_ms": 9020.1,
+        "p50_ratio_with_over_without": 70.8
+      },
+      {
+        "workflow": "ats_opportunity_triage",
+        "mode": "async",
+        "deflection_pct": 80.0,
+        "without_tev_p50_ms": 134.6,
+        "with_tev_p50_ms": 10603.3,
+        "p50_ratio_with_over_without": 78.8
+      }
+    ]
+  },
+  "backend_comparison": [
+    {
+      "arm": "local_chonk",
+      "model": "qwen3.5:9b",
+      "deflection_pct": 45.0,
+      "without_tev_p50_ms": 130.7,
+      "with_tev_p50_ms": 11040.1,
+      "without_tev_acc_pct": 90.0,
+      "with_tev_acc_pct": 90.0,
+      "acc_parity": true,
+      "wakeup_cost_no_usd": 0.0,
+      "wakeup_cost_with_usd": 0.0,
+      "wakeup_cost_delta_pct": 0.0
+    },
+    {
+      "arm": "gemini_flash",
+      "model": "gemini-2.5-flash",
+      "deflection_pct": 45.0,
+      "without_tev_p50_ms": 416.1,
+      "with_tev_p50_ms": 11260.6,
+      "without_tev_acc_pct": 95.0,
+      "with_tev_acc_pct": 95.0,
+      "acc_parity": true,
+      "wakeup_cost_no_usd": 0.249,
+      "wakeup_cost_with_usd": 0.1343,
+      "wakeup_cost_delta_pct": -46.1
+    },
+    {
+      "arm": "openrouter_deepseek",
+      "model": "deepseek/deepseek-chat",
+      "deflection_pct": 45.0,
+      "without_tev_p50_ms": 1141.7,
+      "with_tev_p50_ms": 11823.7,
+      "without_tev_acc_pct": 95.0,
+      "with_tev_acc_pct": 95.0,
+      "acc_parity": true,
+      "wakeup_cost_no_usd": 0.4485,
+      "wakeup_cost_with_usd": 0.2418,
+      "wakeup_cost_delta_pct": -46.1
+    },
+    {
+      "arm": "openrouter_sonnet",
+      "model": "anthropic/claude-sonnet-5.5",
+      "deflection_pct": 45.0,
+      "without_tev_p50_ms": 655.6,
+      "with_tev_p50_ms": 11380.9,
+      "without_tev_acc_pct": 93.3,
+      "with_tev_acc_pct": 93.3,
+      "acc_parity": true,
+      "wakeup_cost_no_usd": 5.025,
+      "wakeup_cost_with_usd": 2.7098,
+      "wakeup_cost_delta_pct": -46.1
+    }
+  ],
+  "script_audit": [
+    {
+      "script": "evals/scripts/bench_callout_deflection.py",
+      "py_compile": "pass",
+      "uses_seed": false,
+      "bytes": 25017
+    },
+    {
+      "script": "evals/scripts/bench_systems_metrics.py",
+      "py_compile": "pass",
+      "uses_seed": false,
+      "bytes": 9032
+    },
+    {
+      "script": "evals/scripts/build_pilot_dataset.py",
+      "py_compile": "pass",
+      "uses_seed": false,
+      "bytes": 25027
+    }
+  ]
+}
