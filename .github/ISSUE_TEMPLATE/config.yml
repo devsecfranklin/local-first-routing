@@ -1,11 +1,14 @@
 blank_issues_enabled: true
 contact_links:
   - name: Read the Compiled White Paper (PDF)
-    url: https://github.com/devsecfranklin/jetson-tev-cluster-whitepaper/blob/main/jetson-tev-cluster-whitepaper.pdf
-    about: Latest compiled two-column PDF draft
+    url: https://github.com/devsecfranklin/local-first-routing/blob/main/paper/jetson-tev-cluster-whitepaper.pdf
+    about: Latest compiled two-column PDF draft (v1.3-empirical)
+  - name: View the Presentation Slide Deck (PDF)
+    url: https://github.com/devsecfranklin/local-first-routing/blob/main/slides/slides.pdf
+    about: Bitsmasher Lab / CU Denver Beamer slides
   - name: Machine-Readable Agent Index (llms.txt)
-    url: https://github.com/devsecfranklin/jetson-tev-cluster-whitepaper/blob/main/llms.txt
+    url: https://github.com/devsecfranklin/local-first-routing/blob/main/llms.txt
     about: Canonical Markdown twin, CSV data files, BibTeX, and example pipelines
-  - name: Experimental Roadmap (EXPERIMENTS-AND-USE-CASES.md)
-    url: https://github.com/devsecfranklin/jetson-tev-cluster-whitepaper/blob/main/EXPERIMENTS-AND-USE-CASES.md
-    about: Full experimental design (Experiments 0-14) and Minimal Empirical Pilot protocol
+  - name: Experimental Roadmap (docs/EXPERIMENTS-AND-USE-CASES.md)
+    url: https://github.com/devsecfranklin/local-first-routing/blob/main/docs/EXPERIMENTS-AND-USE-CASES.md
+    about: Full experimental design (Experiments 0-14) and empirical pilot results

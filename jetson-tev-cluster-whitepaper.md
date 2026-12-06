@@ -18,12 +18,14 @@ keywords:
   - "Dual-Tier Cognitive Architecture"
   - "AI Systems Economics"
   - "Circular IT"
-canonical_pdf: "jetson-tev-cluster-whitepaper.pdf"
-canonical_tex: "jetson-tev-cluster-whitepaper.tex"
+canonical_pdf: "paper/jetson-tev-cluster-whitepaper.pdf"
+canonical_tex: "paper/jetson-tev-cluster-whitepaper.tex"
+slides_pdf: "slides/slides.pdf"
 data_files:
   - "results/task_completion_times.csv"
-bibtex: "mybib.bib"
-repository: "https://github.com/devsecfranklin/jetson-tev-cluster-whitepaper"
+  - "results/backend_comparison.csv"
+bibtex: "paper/mybib.bib"
+repository: "https://github.com/devsecfranklin/local-first-routing"
 ---
 
 # Edge-Accelerated Heuristic Triage: Operating Tev Decision Models on an NVIDIA Jetson Cluster
@@ -32,9 +34,9 @@ repository: "https://github.com/devsecfranklin/jetson-tev-cluster-whitepaper"
 **Principal Investigator / Author:** Franklin E. Diaz (Adjunct Faculty, Information Systems, Business School, University of Colorado Denver; Bitsmasher Lab) — ORCID: `0000-0003-4586-8500`  
 **Contact:** `franklin.diaz@ucdenver.edu` / `franklin@bitsmasher.net`  
 **Engineering Contributors:** Bitsmasher Lab Research Engineering  
-**Date:** December 2, 2026  
+**Date:** December 4, 2026  
 **Status:** Working Draft (v1.3-empirical)  
-**Repository:** `https://github.com/devsecfranklin/jetson-tev-cluster-whitepaper`  
+**Repository:** `https://github.com/devsecfranklin/local-first-routing`  
 
 ---
 
@@ -366,4 +368,4 @@ The combination of the 4-node NVIDIA Jetson Nano 2GB edge cluster (`node900`–`
 5. Haoxuan Wang, Wayne Wu, Yan Yan, and Bolei Zhou. *Looking Back to Move Forward: Temporal Verification for Generative Robot Policies*. arXiv preprint `arXiv:2609.39038v1` [cs.RO], September 30, 2026. Available at: <https://arxiv.org/html/2609.39038v1> (accessed November 30, 2026).
 6. Gemini Team, Google. *Gemini: A Family of Highly Capable Multimodal Models*. arXiv preprint `arXiv:2312.11805` [cs.CL], December 2023. Available at: <https://arxiv.org/abs/2312.11805>.
 
-Full BibTeX database: [`mybib.bib`](mybib.bib).
+Full BibTeX database: [`paper/mybib.bib`](paper/mybib.bib).

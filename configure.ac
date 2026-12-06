@@ -1,6 +1,6 @@
 dnl Process this file with autoconf to produce a configure script.
 AC_PREREQ([2.69])
-AC_INIT([jetson-tev-cluster-whitepaper], [0.2], [franklin@bitsmasher.net])
+AC_INIT([local-first-routing], [1.3.0], [franklin@bitsmasher.net])
 AC_CONFIG_MACRO_DIR([aclocal/latex-m4])
 AC_CONFIG_AUX_DIR([config])
 AM_INIT_AUTOMAKE([foreign])
@@ -15,17 +15,21 @@ AC_PROG_PDFLATEX
 AC_PROG_BIBTEX
 AC_PROG_KPSEWHICH
 AC_LATEX_CLASS_ARTICLE
+AC_LATEX_CLASS([beamer], [beamer])
+AS_IF([test "x$beamer" = "xno"], [
+  AC_MSG_WARN([LaTeX beamer class not found; 'make slides' will be unavailable])
+])
 AC_LATEX_PACKAGE_AMSMATH
 AC_LATEX_PACKAGE_FONTENC
 AC_LATEX_PACKAGE([pgfplots], [article], [pgfplots])
 AS_IF([test "x$pgfplots" = "xno"], [
-  AC_MSG_ERROR([LaTeX package pgfplots is required to render the Results graphs])
+  AC_MSG_ERROR([LaTeX package pgfplots is required to render Results graphs])
 ])
 
 dnl Build automation and visual QA utilities (per n0ctilucent/latex-tips)
 AC_PATH_PROG([LATEXMK], [latexmk])
 AS_IF([test -z "$LATEXMK"], [
-  AC_MSG_ERROR([latexmk is required to build the PDF white paper])
+  AC_MSG_ERROR([latexmk is required to build the PDF white paper and slides])
 ])
 
 AC_PATH_PROG([PDFTOPPM], [pdftoppm])
@@ -40,6 +44,8 @@ AS_IF([test -z "$PANDOC"], [
 
 AC_CONFIG_FILES([
   Makefile
+  paper/Makefile
+  slides/Makefile
 ])
 
 AC_OUTPUT

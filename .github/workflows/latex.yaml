@@ -1,11 +1,12 @@
-name: Build LaTeX White Paper
+name: Build LaTeX White Paper & Slides
 
 on:
   push:
     branches: [ main ]
     paths:
-      - '**/*.tex'
-      - '**/*.bib'
+      - 'paper/**'
+      - 'slides/**'
+      - 'images/**'
       - 'results/*.csv'
       - 'configure.ac'
       - 'Makefile.am'
@@ -13,8 +14,9 @@ on:
   pull_request:
     branches: [ main ]
     paths:
-      - '**/*.tex'
-      - '**/*.bib'
+      - 'paper/**'
+      - 'slides/**'
+      - 'images/**'
       - 'results/*.csv'
       - 'configure.ac'
       - 'Makefile.am'
@@ -29,12 +31,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Check out repository
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6
 
       - name: Source hygiene check (stray TODO/FIXME/XXX comments)
         run: |
-          if grep -niE '%.*\b(TODO|FIXME|XXX|HACK)\b' jetson-tev-cluster-whitepaper.tex; then
-            echo "::error::Found stray draft comments in jetson-tev-cluster-whitepaper.tex"
+          if grep -niE '%.*\b(TODO|FIXME|XXX|HACK)\b' paper/jetson-tev-cluster-whitepaper.tex slides/slides.tex slides/preamble.tex; then
+            echo "::error::Found stray draft comments in LaTeX sources"
             exit 1
           fi
 
@@ -42,18 +44,28 @@ jobs:
         uses: xu-cheng/latex-action@6549dc21effb2730855a1281407ecfcececc6c1b # v4
         with:
           root_file: jetson-tev-cluster-whitepaper.tex
+          working_directory: paper
           args: '-pdf -file-line-error -interaction=nonstopmode -synctex=1'
 
-      - name: Verify zero undefined citations or cross-references
+      - name: Verify zero undefined citations or cross-references in paper
         run: |
-          if grep -E "Citation .* undefined|Reference .* undefined|There were undefined references" jetson-tev-cluster-whitepaper.log; then
-            echo "::error::Undefined citations or cross-references detected in LaTeX log"
+          if grep -E "Citation .* undefined|Reference .* undefined|There were undefined references" paper/jetson-tev-cluster-whitepaper.log; then
+            echo "::error::Undefined citations or cross-references detected in paper log"
             exit 1
           fi
 
-      - name: Upload compiled PDF artifact
-        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+      - name: Compile Bitsmasher Lab Beamer slide deck (zero --shell-escape)
+        uses: xu-cheng/latex-action@6549dc21effb2730855a1281407ecfcececc6c1b # v4
         with:
-          name: jetson-tev-cluster-whitepaper-pdf
-          path: jetson-tev-cluster-whitepaper.pdf
+          root_file: slides.tex
+          working_directory: slides
+          args: '-pdf -file-line-error -interaction=nonstopmode -synctex=1'
+
+      - name: Upload compiled white paper & slides PDFs
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: local-first-routing-pdfs
+          path: |
+            paper/jetson-tev-cluster-whitepaper.pdf
+            slides/slides.pdf
           if-no-files-found: error

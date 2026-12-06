@@ -1,6 +1,6 @@
 # Empirical Results Data (`results/`)
 
-This directory holds CSV inputs consumed directly by `pgfplots` inside [`jetson-tev-cluster-whitepaper.tex`](../jetson-tev-cluster-whitepaper.tex) when building the PDF via `make`.
+This directory holds CSV inputs consumed directly by `pgfplots` inside [`paper/jetson-tev-cluster-whitepaper.tex`](../paper/jetson-tev-cluster-whitepaper.tex) and [`slides/slides.tex`](../slides/slides.tex) when building PDFs via `make`.
 
 ## `task_completion_times.csv`
 
