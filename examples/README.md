@@ -1,6 +1,6 @@
 # Reference Production Use Cases (`examples/`)
 
-This directory contains sanitized, runnable reference implementations of the production edge workloads documented in **Section 4** of [`jetson-tev-cluster-whitepaper.md`](../jetson-tev-cluster-whitepaper.md) and **Part 3** of [`EXPERIMENTS-AND-USE-CASES.md`](../EXPERIMENTS-AND-USE-CASES.md).
+This directory contains sanitized, runnable reference implementations of the production edge workloads documented in **Section 4** of [`paper/jetson-tev-cluster-whitepaper.md`](../paper/jetson-tev-cluster-whitepaper.md) and **Part 3** of [`docs/EXPERIMENTS-AND-USE-CASES.md`](../docs/EXPERIMENTS-AND-USE-CASES.md).
 
 All personal credentials, private claim identifiers, and personal resume files have been removed or replaced with configurable environment variables and `*.example.*` templates so researchers and autonomous agents can inspect and replicate the exact Dual-Tier Cognitive Architecture safely.
 

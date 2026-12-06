@@ -6,7 +6,7 @@ One job: draft or update whitepaper and slide content from verified analysis out
 - Working (this run): `../02_analyze/output/statistics.json`
 - Working (this run): `../02_analyze/output/analysis-report.md`
 - Working (this run): `../../paper/jetson-tev-cluster-whitepaper.tex`
-- Working (this run): `../../jetson-tev-cluster-whitepaper.md`
+- Working (this run): `../../paper/jetson-tev-cluster-whitepaper.md`
 - Working (this run): `../../slides/slides.tex`
 - Reference (every run): `../../_shared/paper-standards.md`
 
