@@ -41,4 +41,4 @@ University of Colorado Denver (Business School — Information Systems) / Bitsma
 
 See [CITATION.cff](CITATION.cff) for citation metadata.  
 [![DOI](https://zenodo.org/badge/721994475.svg)](https://doi.org/10.5281/zenodo.1613936)  
-Distributed under CC BY 4.0: <https://creativecommons.org/licenses/by/4.0/>
+White paper, slides, and datasets are distributed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); reference code and evaluation scripts are distributed under the [MIT License](LICENSE).

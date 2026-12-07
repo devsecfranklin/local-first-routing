@@ -5,7 +5,7 @@
 - **Repository:** https://github.com/devsecfranklin/local-first-routing
 - **Author:** Franklin E. Diaz (University of Colorado Denver, Business School — Information Systems; Bitsmasher Lab)
 - **ORCID:** https://orcid.org/0000-0003-4586-8500
-- **Status:** Working Draft (`v1.3.1`, December 5, 2026)
+- **Status:** Working Draft (`v1.4.0-dev`, December 5, 2026)
 - **Core Premise:** Paired A/B evaluation comparing **WITH `tev1:0.8b`** (System 1 edge gating on 4× depreciated NVIDIA Jetson Nano 2GB nodes `node900`–`node903` via Jev `/v1/systemone`) vs. **WITHOUT `tev1`** (System 2 / "Step 2" workstation or cloud models alone) across task-completion time ($T_{\text{with}} = T_1 + (1-d)T_2 < T_2 \iff d > T_1/T_2$), context-wakeup economics, prompt-cache TTL drift, legacy-hardware containment, and the Hardware Viability Frontier.
 
 ## Primary Machine-Readable Artifacts

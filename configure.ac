@@ -1,6 +1,6 @@
 dnl Process this file with autoconf to produce a configure script.
 AC_PREREQ([2.69])
-AC_INIT([local-first-routing], [1.3.1], [franklin@bitsmasher.net])
+AC_INIT([local-first-routing], [1.4.0], [franklin@bitsmasher.net])
 AC_CONFIG_MACRO_DIR([aclocal/latex-m4])
 AC_CONFIG_AUX_DIR([config])
 AM_INIT_AUTOMAKE([foreign])

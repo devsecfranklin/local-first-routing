@@ -7,7 +7,7 @@ email:
   - "franklin.diaz@ucdenver.edu"
   - "franklin@bitsmasher.net"
 date: "2026-12-05"
-version: "1.3.1"
+version: "1.4.0-dev"
 status: "Working Draft"
 keywords:
   - "Edge AI"
@@ -35,7 +35,7 @@ repository: "https://github.com/devsecfranklin/local-first-routing"
 **Contact:** `franklin.diaz@ucdenver.edu` / `franklin@bitsmasher.net`  
 **Engineering Contributors:** Bitsmasher Lab Research Engineering  
 **Date:** December 5, 2026  
-**Status:** Working Draft (v1.3.1)  
+**Status:** Working Draft (v1.4.0-dev)  
 **Repository:** `https://github.com/devsecfranklin/local-first-routing`  
 
 ---
